@@ -14,7 +14,7 @@
   --card: rgba(255,255,255,0.04);
   --border: rgba(255,255,255,0.10);
   --gold: #f7c948;
-  --green: #00e676;
+  --green: #00e676; 
   --brother-blue: #00509d; 
   --text: #f0f0f0;
   --muted: #888;
@@ -40,6 +40,7 @@ body::before { content:''; position:fixed; top:0;left:0;width:100%;height:100%; 
   flex-wrap:wrap; gap:16px; backdrop-filter:blur(20px);
   box-shadow:0 8px 30px rgba(0,150,214,.15);
 }
+
 .bl { display:flex;align-items:center;gap:14px; }
 .av { width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,var(--brand-new),#00509d);display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;color:#fff;border:2px solid rgba(255,255,255,.8); position:relative; z-index:1; animation: pulseGlow 2s infinite; cursor:pointer; }
 .av::before { content:''; position:absolute; top:-4px; left:-4px; right:-4px; bottom:-4px; border-radius:50%; border:2px dashed var(--gold); animation: spinBorder 8s linear infinite; z-index:-1; }
@@ -195,6 +196,147 @@ body::before { content:''; position:fixed; top:0;left:0;width:100%;height:100%; 
   margin: auto;
 }
 
+/* ==========================================================================
+   💥 KKT LOGO: 3D POP-OUT & GOLDEN SHINE
+   ========================================================================== */
+
+/* ✅ सिर्फ हेडर वाले CSS में यह अपडेट करें */
+.brand-hdr {
+  padding: 10px 26px !important; 
+  
+  /* 🚨 मेन फिक्स: हार्ड ग्रीन बॉर्डर को पूरी तरह से (चारों तरफ से) खत्म कर दिया */
+  border: none !important; 
+  
+  /* 💡 अगर राइट साइड में हल्का सा किनारा दिखाना है तो यह इनर शैडो काम करेगा (हार्ड लाइन नहीं देगा) */
+  box-shadow: inset -2px 0px 10px rgba(78, 171, 42, 0.1), 0 12px 40px rgba(0, 0, 0, 0.6) !important;
+  
+  /* नीचे का बैकग्राउंड पहले वाला ही है */
+  background: linear-gradient(to right, 
+    #05131c 0%, 
+    #05131c 120px, 
+    rgba(2, 66, 91, 0.95) 180px, 
+    rgba(78, 171, 42, 0.15) 100% 
+  ) !important;
+  
+  overflow: visible !important;
+}
+
+/* ✅ 2. लोगो का साइज़ बड़ा किया और पल्स रिंग को पूरी तरह डिसेबल किया */
+.av {
+  width: 130px !important;     /* 🚨 येलो लाइन फिक्स: लोगो का साइज़ बड़ा कर दिया */
+  height: 130px !important;
+  background: transparent !important;
+  border: none !important;
+  position: relative !important;
+  overflow: visible !important; 
+  z-index: 100 !important;
+  
+  /* पल्स या रिंग इफ़ेक्ट को ज़बरदस्ती रोकने के लिए */
+  box-shadow: none !important; 
+  animation: none !important;  
+  
+  /* पतली हुई पट्टी के हिसाब से लोगो की पोजीशन एडजस्ट की */
+  margin-left: -30px !important;   
+  margin-top: -25px !important;    
+  margin-bottom: -22px !important; 
+}
+
+/* पुराने रिंग या बॉर्डर एनीमेशन को 100% किल करने के लिए */
+.av::before, .av::after { 
+  display: none !important; 
+  animation: none !important;
+  box-shadow: none !important;
+}
+
+.kkt-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  /* शैडो: सिर्फ डेप्थ के लिए, नो ग्लो */
+  filter: drop-shadow(4px 6px 6px rgba(0, 0, 0, 0.65));
+  /* हार्टबीट एनीमेशन: 2.5 सेकंड का साइकिल, एकदम स्मूथ */
+  animation: heartbeat 2.5s infinite ease-in-out;
+}
+
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  15% { transform: scale(1.08); } /* पहला धड़कन */
+  30% { transform: scale(1); }    /* वापस */
+  45% { transform: scale(1.05); } /* छोटा धड़कन */
+  60% { transform: scale(1); }    /* शांत */
+  100% { transform: scale(1); }
+}
+
+/* ==========================================================================
+   © KKT WATERMARK BRANDING (Right Corner)
+   ========================================================================== */
+.main-img-box {
+  position: relative !important; /* यह बहुत जरूरी है ताकि वॉटरमार्क बॉक्स के बाहर न भागे */
+}
+
+.watermark-logo {
+  position: absolute;
+  bottom: 15px;         /* नीचे से 15px की दूरी */
+  right: 15px;          /* राइट साइड से 15px की दूरी */
+  width: 65px;          /* वॉटरमार्क का साइज़ (जरूरत के हिसाब से कम/ज्यादा करें) */
+  height: auto;
+  opacity: 0.4;         /* 🚨 ट्रांसपेरेंसी (0.1 से 1.0) - 0.4 एकदम परफेक्ट हल्का लुक देगा */
+  pointer-events: none; /* 🚨 बहुत जरूरी: ताकि माउस होवर या ज़ूम करने में वॉटरमार्क डिस्टर्ब न करे */
+  z-index: 10;          /* इमेज के ऊपर रखने के लिए */
+  filter: drop-shadow(1px 2px 3px rgba(0,0,0,0.5)); /* डार्क और लाइट दोनों इमेजेस पर दिखने के लिए हल्का शैडो */
+}
+
+/* ==========================================================================
+   🎯 MODAL CENTERING & SUSTAINED WATERMARK (ULTRA-PRO FIX)
+   ========================================================================== */
+
+/* 1. पूरे ब्लैक मोडल बॉक्स को परफेक्ट सेंटर अलाइन करने के लिए */
+#imgZoomModal {
+  display: flex !important;
+  align-items: center !important;     /* वर्टिकली सेंटर (Top to Bottom) */
+  justify-content: center !important;  /* हॉरिजॉन्टली सेंटर (Left to Right) */
+  position: fixed !important;
+  z-index: 999999 !important;
+  left: 0; top: 0; width: 100vw; height: 100vh;
+  background-color: rgba(0,0,0,0.9) !important;
+}
+
+/* 2. इमेज के पैरेंट बॉक्स को इमेज के साइज के बराबर लॉक करने के लिए */
+#imgZoomModal .modal-content {
+  position: relative !important;
+  display: inline-block !important; /* ज़ूम इमेज के एम्बेडेड साइज को रैप करेगा */
+  margin: 0 auto !important;
+  max-width: 90% !important;
+  max-height: 90% !important;
+  text-align: center !important;
+}
+
+/* 3. बड़ी ज़ूम इमेज की सेटिंग्स - यह हमेशा सेंटर में ही स्केल होगी */
+#modalZoomImg {
+  z-index: 10 !important;
+  position: relative !important;
+  max-width: 100% !important;
+  max-height: 85vh !important;
+  object-fit: contain !important;
+  transform-origin: center center !important; /* 🚨 ज़ूम हमेशा सेंटर से होगा, राइट से नहीं */
+}
+
+/* 4. वॉटरमार्क की परमानेंट सस्टेनड पोजीशन (नो ग्लो, सिर्फ डेप्थ) */
+.modal-watermark {
+  position: absolute !important;
+  bottom: 20px !important;    /* इमेज के निचले कोने से एकदम सटीक दूरी */
+  right: 20px !important;     /* राइट कोने से सटीक दूरी */
+  width: 80px !important;     /* वॉटरमार्क का साइज प्रो-लुकिंग रखने के लिए */
+  height: auto !important;
+  opacity: 0.35 !important;   /* हल्का ट्रांसपेरेंट इफेक्ट ताकि मेन इमेज दिखे */
+  pointer-events: none !important; /* माउस और टच इवेंट्स इसे डिस्टर्ब नहीं करेंगे */
+  z-index: 9999999 !important; /* 🚨 इसे इमेज के हर हाल में ऊपर रखने के लिए सुपर हाई z-index */
+  
+  /* डार्क और लाइट दोनों बैकग्राउंड पर वॉटरमार्क को उभारने के लिए 3D शैडो */
+  filter: drop-shadow(2px 3px 4px rgba(0,0,0,0.7)) !important;
+  transform: none !important; /* इमेज ज़ूम होने पर वॉटरमार्क खुद बड़ा नहीं होगा, स्थिर रहेगा */
+}
+
 </style>
 </head>
 <body>
@@ -205,7 +347,9 @@ body::before { content:''; position:fixed; top:0;left:0;width:100%;height:100%; 
 <!-- 👑 ब्रांड हेडर -->
 <div class="brand-hdr">
   <div class="bl">
-    <div class="av" title="Kamal Kant Tiwari">KKT</div>
+    <div class="av" title="Kamal Kant Tiwari">
+  <img id="kktLogo" class="kkt-logo-img" src="https://res.cloudinary.com/dje4iytsn/image/upload/v1782749801/new_bcavrg.png" alt="KKT Logo">
+</div>
     <div><div class="bn">Kamal Kant Tiwari</div><div class="bs">High-Performance IT Systems & Hardware</div></div>
   </div>
   <div class="br">
@@ -222,6 +366,7 @@ body::before { content:''; position:fixed; top:0;left:0;width:100%;height:100%; 
     <!-- 1. मेन इमेज / वीडियो -->
     <div class="main-img-box" id="mainImgBox">
       <span class="main-prev" onclick="slideMainImage(-1)">&#10094;</span>
+      <img src="https://res.cloudinary.com/dje4iytsn/image/upload/v1782749801/new_bcavrg.png" class="watermark-logo" alt="KKT Watermark">
       
       <!-- ✅ HIDDEN VIDEO TAG: जब भी आपको वीडियो लगाना हो, JS में object के अंदर isVideo: true कर दें -->
       <video id="mainDisplayVideo" controls autoplay muted loop style="display:none; max-width:98%; max-height:98%; border-radius:8px;">
@@ -839,6 +984,89 @@ if (mainBoxEl) {
 
 // 💡 स्लाइडर शुरू करें (बिना किसी ऑटो-स्क्रॉल के)
 startAutoSlide();
+
+// ==========================================================================
+// 🚀 KKT LOGO HACK-STYLE PARTICLE ASSEMBLY LOGIC
+// ==========================================================================
+function assembleKKTLogo() {
+  const logo = document.getElementById("kktLogo");
+  const container = document.querySelector(".av");
+  if (!logo || !container) return;
+
+  // 1. पहले से चल रहे एनीमेशन को रीसेट करें
+  logo.classList.remove("assembled");
+  
+  const totalParticles = 45; // कुल चमकते डॉट्स की संख्या
+  
+  for (let i = 0; i < totalParticles; i++) {
+    const p = document.createElement("div");
+    p.className = "logo-particle";
+    
+    // लोगो के थीम कलर के हिसाब से रैंडम कलर डिस्ट्रीब्यूशन (Lime Green या White)
+    if (Math.random() > 0.5) {
+      p.style.background = "#ffffff";
+      p.style.boxShadow = "0 0 8px #ffffff, 0 0 12px #02425B";
+    }
+
+    container.appendChild(p);
+
+    // 2. पार्टिकल्स को चारों तरफ स्क्रीन पर दूर-दूर बिखेरना (Scatter Phase)
+    const angle = Math.random() * Math.PI * 2;
+    const distance = 150 + Math.random() * 200; // 150px से 350px की दूरी से आएंगे
+    const scatterX = Math.cos(angle) * distance;
+    const scatterY = Math.sin(angle) * distance;
+
+    p.style.opacity = "1";
+    p.style.transform = `translate(${scatterX}px, ${scatterY}px) scale(${1 + Math.random() * 2})`;
+
+    // 3. असेंबली फेज: माइक्रो-टाइमआउट देकर पार्टिकल्स को सेंटर की तरफ खींचना
+    setTimeout(() => {
+      p.style.transform = `translate(-50%, -50%) scale(0.1)`;
+      p.style.opacity = "0.7";
+    }, 80);
+
+    // 4. काम खत्म होने के बाद कचरा साफ (DOM Cleanup)
+    setTimeout(() => { p.remove(); }, 1200);
+  }
+
+  // 5. जैसे ही सारे पार्टिकल्स सेंटर में टकराएंगे, लोगो फ्लैश होकर एक्टिव हो जाएगा
+  setTimeout(() => {
+    logo.classList.add("assembled");
+  }, 1100);
+}
+
+// 💡 स्मार्ट लूप: पेज लोड होने पर चलेगा, और हर 12 सेकंड में यह कमाल दोबारा दिखेगा!
+window.addEventListener('load', () => {
+  setTimeout(assembleKKTLogo, 600); 
+  setInterval(assembleKKTLogo, 12000); 
+});
+
+
+// ==========================================================================
+// 🛑 ESC KEYBOARD BEHAVIOR (सिर्फ एस्केप बटन के लिए)
+// ==========================================================================
+
+document.addEventListener('keydown', (e) => {
+    // अगर यूजर ने Escape बटन दबाया है
+    if (e.key === "Escape" || e.key === "Esc") {
+        // स्क्रीन पर खुले हुए मोडल (Modal) को ढूँढें
+        const openModals = document.querySelectorAll('div[id*="modal"], div[class*="modal"], div[id*="Modal"]');
+        
+        openModals.forEach(modal => {
+            // चेक करें कि मोडल सच में ओपन (visible) है या नहीं
+            if (window.getComputedStyle(modal).display !== 'none') {
+                // क्लोज बटन को ढूँढें
+                const closeBtn = modal.querySelector('.close, [class*="close"], [id*="close"]');
+                
+                if (closeBtn) {
+                    closeBtn.click(); // क्लोज बटन को ऑटो-क्लिक कर दें
+                } else {
+                    modal.style.display = 'none'; // अगर बटन नहीं मिला तो डायरेक्ट हाइड कर दें
+                }
+            }
+        });
+    }
+});
 
 </script>
 </body>
