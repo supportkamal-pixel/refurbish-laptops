@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Refurbished Corporate Laptops Quotation — Kamal Kant Tiwari</title>
+<!-- Google Fonts -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+/* ✅ KKT ULTRA PRO THEME VARIABLES (आपका ओरिजिनल CSS) */
+:root {
+  --bg: #0d0d1a;
+  --card: rgba(255,255,255,0.04);
+  --border: rgba(255,255,255,0.10);
+  --gold: #f7c948;
+  --green: #00e676;
+  --brother-blue: #00509d; 
+  --text: #f0f0f0;
+  --muted: #888;
+  --brand-new: #00b8d4;
+  --amz-red: #cc0c39;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Inter',sans-serif; background:linear-gradient(135deg,#0d0d1a 0%,#151530 60%,#0a1020 100%); color:var(--text); min-height:100vh; overflow-x: hidden; }
+
+/* ✅ बैकग्राउंड पार्टिकल्स एनीमेशन */
+body::before { content:''; position:fixed; top:0;left:0;width:100%;height:100%; background:radial-gradient(circle at 20% 20%,rgba(0,184,212,.08) 0%,transparent 50%),radial-gradient(circle at 80% 80%,rgba(0,80,157,.08) 0%,transparent 50%); pointer-events:none; z-index:0; }
+.particles { position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:hidden; }
+.particle { position:absolute;border-radius:50%;background:rgba(0,184,212,.2);animation:pFloat linear infinite; }
+@keyframes pFloat { 0%{transform:translateY(100vh) rotate(0deg);opacity:0} 10%,90%{opacity:1} 100%{transform:translateY(-10vh) rotate(720deg);opacity:0} }
+
+.wrap { max-width:1400px;margin:0 auto;padding:20px;position:relative;z-index:1; }
+
+/* ✅ ब्रांड हेडर (Top Bar) */
+.brand-hdr {
+  background:linear-gradient(135deg,rgba(0,50,150,.65) 0%,rgba(0,130,210,.45) 50%,rgba(0,50,150,.65) 100%);
+  border:1px solid rgba(0,150,214,.45); border-radius:16px; padding:18px 26px;
+  margin-bottom:26px; display:flex; align-items:center; justify-content:space-between;
+  flex-wrap:wrap; gap:16px; backdrop-filter:blur(20px);
+  box-shadow:0 8px 30px rgba(0,150,214,.15);
+}
+.bl { display:flex;align-items:center;gap:14px; }
+.av { width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,var(--brand-new),#00509d);display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;color:#fff;border:2px solid rgba(255,255,255,.8); position:relative; z-index:1; animation: pulseGlow 2s infinite; cursor:pointer; }
+.av::before { content:''; position:absolute; top:-4px; left:-4px; right:-4px; bottom:-4px; border-radius:50%; border:2px dashed var(--gold); animation: spinBorder 8s linear infinite; z-index:-1; }
+@keyframes spinBorder { 100% { transform:rotate(360deg); } }
+@keyframes pulseGlow { 0% { box-shadow: 0 0 0 0 rgba(0, 184, 212, 0.7); } 70% { box-shadow: 0 0 0 12px rgba(0, 184, 212, 0); } 100% { box-shadow: 0 0 0 0 rgba(0, 184, 212, 0); } }
+
+.bn { font-size:20px;font-weight:800;background:linear-gradient(135deg,#fff,var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text; }
+.bs { font-size:10px;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:2px;margin-top:2px; }
+.br { display:flex;align-items:center;gap:18px;flex-wrap:wrap; }
+.cr { display:flex;align-items:center;gap:8px;font-size:12px;color:rgba(255,255,255,.85); }
+.cr a { color:inherit; text-decoration:none; } .cr a:hover { color:var(--gold); }
+.qref { background:rgba(247,201,72,.14);border:1px solid rgba(247,201,72,.3);border-radius:8px;padding:6px 12px;text-align:center; }
+.ql { font-size:8px;color:var(--gold);text-transform:uppercase;letter-spacing:1px; }
+.qv { font-size:13px;font-weight:700;color:#fff; }
+
+/* ✅ AMAZON STYLE E-COMMERCE LAYOUT */
+.amazon-layout { display: flex; flex-direction: column; gap: 30px; margin-top: 20px; }
+@media (min-width: 992px) { .amazon-layout { flex-direction: row; align-items: flex-start; } }
+
+/* --- LEFT SIDE: GALLERY --- */
+.gallery-section { width: 100%; background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 16px; padding: 20px; backdrop-filter: blur(10px); }
+@media (min-width: 992px) { .gallery-section { width: 45%; position: sticky; top: 20px; } }
+.main-img-box { width: 100%; height: 350px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; border: 2px solid transparent; transition: 0.3s; }
+.main-img-box:hover { border-color: rgba(0, 184, 212, 0.5); box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+.main-img-box img, .main-img-box video { max-width: 98%; max-height: 98%; object-fit: contain; transition: transform 0.4s ease; filter: drop-shadow(0 5px 15px rgba(0,0,0,0.1)); }
+.main-img-box img { cursor: zoom-in; }
+.main-img-box:hover img { transform: scale(1.05); }
+
+.thumb-row { display: flex; gap: 12px; margin-top: 15px; overflow-x: auto; padding-bottom: 5px; scroll-behavior: smooth; }
+.thumb-row::-webkit-scrollbar { height: 4px; }
+.thumb-row::-webkit-scrollbar-thumb { background: var(--brand-new); border-radius: 4px; }
+.thumb-box { width: 70px; height: 70px; background: #ffffff; border: 2px solid rgba(255,255,255,0.2); border-radius: 8px; display: flex; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0; transition: 0.3s; padding: 5px; position: relative; }
+.thumb-box img { width: 100%; height: 100%; object-fit: contain; }
+.thumb-box.active { border: 2px solid var(--brand-new); box-shadow: 0 0 10px rgba(0, 184, 212, 0.4); transform: scale(1.05); }
+
+/* Play Icon Overlay for Video Thumbnails */
+.video-icon-overlay { position: absolute; color: rgba(255,0,0,0.8); font-size: 24px; top: 50%; left: 50%; transform: translate(-50%, -50%); display: none; }
+
+/* --- RIGHT SIDE: DETAILS SECTION --- */
+.details-section { width: 100%; display: flex; flex-direction: column; gap: 20px; }
+@media (min-width: 992px) { .details-section { width: 55%; } }
+
+.prod-header .badge { display:inline-block; background:rgba(0,184,212,.15); color:#00e5ff; padding:5px 14px; border-radius:50px; font-size:11px; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; margin-bottom:12px; border:1px solid rgba(0,184,212,.3); }
+.prod-header h1 { font-size:clamp(22px, 3vw, 32px); font-weight:900; background:linear-gradient(135deg,#fff 0%,var(--brand-new) 80%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; line-height:1.2; margin-bottom: 8px; }
+.prod-header p { color:var(--muted); font-size:14px; }
+
+/* ✅ AMAZON STYLE PRICING */
+.amz-price-box { border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 15px; }
+.mrp-row { font-size: 14px; color: var(--muted); margin-bottom: 4px; }
+.mrp-strike { text-decoration: line-through; }
+.kkt-price-row { display: flex; align-items: baseline; gap: 12px; margin-bottom: 6px; }
+.discount-badge { color: var(--amz-red); font-weight: 800; font-size: 24px; }
+.kkt-price { font-size: 34px; font-weight: 900; color: #fff; }
+.save-row { font-size: 13px; color: var(--green); font-weight: 600; margin-bottom: 5px; }
+.tax-hint { font-size: 11px; color: rgba(255,255,255,0.5); }
+
+/* ✅ VARIANT SELECTOR */
+.variant-selector { margin-bottom: 15px; }
+.v-title { font-size: 13px; color: #fff; font-weight: 600; margin-bottom: 10px; display:flex; justify-content:space-between; }
+.v-options { display: flex; gap: 10px; flex-wrap: wrap; }
+.v-btn { flex:1; min-width: 150px; background: rgba(0,0,0,0.3); border: 2px solid rgba(255,255,255,0.2); color: #fff; padding: 10px 12px; border-radius: 8px; cursor: pointer; font-weight: 700; transition: 0.3s; text-align: center; }
+.v-btn:hover { border-color: rgba(255,255,255,0.5); }
+.v-btn.active { border-color: var(--gold); background: rgba(247,201,72,0.1); box-shadow: 0 0 15px rgba(247,201,72,0.15); }
+.v-btn span { display: block; font-size: 10.5px; color: var(--muted); margin-top: 4px; font-weight: 500; }
+.v-btn.active span { color: var(--gold); }
+
+/* ✅ SERVICE BADGES */
+.service-row { display: flex; gap: 15px; border-top: 1px dashed rgba(255,255,255,0.1); border-bottom: 1px dashed rgba(255,255,255,0.1); padding: 15px 0; margin-bottom: 10px; }
+.srv-item { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; width: 33%; }
+.srv-icon { font-size: 26px; }
+.srv-text { font-size: 11px; color: rgba(255,255,255,0.8); font-weight: 600; line-height: 1.3; }
+
+/* Specs Container & Action Buttons */
+.specs-container { background: rgba(0,0,0,0.2); border: 1px solid var(--border); border-radius: 14px; padding: 20px; }
+.specs-container h3 { font-size:16px; color:#fff; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:10px; margin-bottom:15px; }
+.spec-row { display: flex; padding: 8px 0; border-bottom: 1px dashed rgba(255,255,255,0.05); font-size: 13.5px; }
+.spec-row:last-child { border-bottom: none; }
+.spec-key { width: 40%; color: var(--muted); font-weight: 500; }
+.spec-val { width: 60%; color: #fff; font-weight: 600; }
+.hl { color: var(--brand-new); font-weight: 800; }
+
+.action-btns { display:flex; gap:12px; margin-top:10px; }
+.btn-call { flex:1; background:linear-gradient(135deg, #00b259, #008a45); color:#fff; font-weight:800; padding:15px; border-radius:10px; text-align:center; text-decoration:none; display:inline-flex; align-items:center; justify-content:center; gap:6px; transition:0.3s; border:1px solid #00e676; font-size:16px; }
+.btn-wa { flex:1; background:linear-gradient(135deg, #25D366, #128C7E); color:#fff; font-weight:800; padding:15px; border-radius:10px; text-align:center; text-decoration:none; display:inline-flex; align-items:center; justify-content:center; gap:6px; transition:0.3s; border:1px solid #4FCE5D; font-size:16px; }
+.btn-call:hover, .btn-wa:hover { transform:translateY(-3px); box-shadow:0 8px 20px rgba(0,230,118,0.3); }
+
+/* Footer & Modal */
+.kkt-footer { background: rgba(10, 75, 168, 0.45); backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 12px; padding: 25px 20px; text-align: center; margin-top: 40px; margin-bottom: 20px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); width: 100%; }
+.kf-badge { display: inline-block; border: 2px solid var(--gold); color: var(--gold); font-weight: 800; padding: 6px 18px; border-radius: 8px; font-size: 14px; letter-spacing: 2px; margin-bottom: 15px; transform: rotate(-3deg); background: rgba(0, 0, 0, 0.15); }
+.kf-name { font-size: 22px; font-weight: 800; color: #fff; margin-bottom: 4px; }
+.kf-sub { font-size: 12px; font-weight: 500; color: rgba(255,255,255,0.9); margin-bottom: 20px; }
+.kf-contact { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; font-size: 13px; font-weight: 600; color: #fff; margin-bottom: 20px; }
+.kf-contact a { color: #fff; text-decoration: none; }
+.kf-meta { font-size: 11px; color: rgba(255,255,255,0.7); line-height: 1.6; }
+
+.modal-overlay { display: none; position: fixed; z-index: 9999; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.95); backdrop-filter: blur(8px); touch-action: none; }
+.modal-content { position: absolute; top: 50%; left: 50%; width: 95vw; height: 85vh; max-width: 1200px; transform: translate(-50%, -50%) scale(1); border-radius: 12px; box-shadow: 0 10px 50px rgba(0,0,0,0.8); object-fit: contain; cursor: grab; }
+.modal-close { position: absolute; top: 20px; right: 35px; color: #fff; font-size: 40px; font-weight: bold; cursor: pointer; z-index: 10001; }
+.modal-controls { position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); display: flex; gap: 50px; z-index: 10001; }
+.modal-prev, .modal-next { color: #fff; font-size: 22px; font-weight: 900; cursor: pointer; background: rgba(0, 184, 212, 0.25); border: 2px solid var(--brand-new); border-radius: 50%; display: flex; align-items: center; justify-content: center; width: 55px; height: 55px; backdrop-filter: blur(10px); box-shadow: 0 0 15px rgba(0, 184, 212, 0.4); transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+.modal-prev:hover, .modal-next:hover { background: var(--brand-new); color: #000; border-color: #fff; transform: scale(1.15) translateY(-2px); box-shadow: 0 8px 25px rgba(0, 184, 212, 0.7); }
+
+@media (max-width: 991px) { .desktop-only { display: none !important; } .mobile-only { display: block !important; } }
+@media (min-width: 992px) { .desktop-only { display: block !important; } .mobile-only { display: none !important; } }
+
+/* TABS LOGIC */
+.tab-header { display: flex; gap: 10px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px; }
+.tab-btn { background: transparent; border: none; color: var(--muted); font-size: 15px; font-weight: 700; cursor: pointer; padding: 8px 12px; transition: 0.3s; position: relative; }
+.tab-btn:hover { color: #fff; }
+.tab-btn.active { color: var(--brand-new); }
+.tab-btn.active::after { content: ''; position: absolute; bottom: -11px; left: 0; width: 100%; height: 2px; background: var(--brand-new); box-shadow: 0 0 10px rgba(0, 184, 212, 0.5); }
+.tab-content { display: none; animation: fadeIn 0.4s ease; }
+.tab-content.active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Specs Group Styling */
+.spec-group-title { font-size: 13px; color: var(--gold); text-transform: uppercase; letter-spacing: 1px; margin: 15px 0 8px 0; border-bottom: 1px dashed rgba(247,201,72,0.3); padding-bottom: 4px; }
+.feature-list { list-style: none; padding-left: 10px; }
+.feature-list li { font-size: 13.5px; color: #fff; margin-bottom: 12px; line-height: 1.5; position: relative; padding-left: 20px; }
+.feature-list li::before { content: '✨'; position: absolute; left: 0; top: 2px; font-size: 12px; }
+
+/* IT PROFILE CARD */
+.it-profile { margin-top:25px; padding:18px; background:linear-gradient(135deg, rgba(255,255,255,0.02), rgba(0,184,212,0.05)); border:1px solid rgba(0,184,212,0.2); border-radius:14px; }
+.it-title { font-size:14px; font-weight:800; color:var(--brand-new); text-transform:uppercase; letter-spacing:1px; margin-bottom:12px; display:flex; align-items:center; gap:8px; }
+.it-list { list-style:none; }
+.it-list li { font-size:13px; color:rgba(255,255,255,0.85); margin-bottom:8px; padding-left:22px; position:relative; }
+.it-list li::before { content:'✔'; position:absolute; left:0; color:var(--gold); font-size:12px; font-weight:900; }
+
+/* Slider Arrows */
+.main-prev, .main-next { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(0, 184, 212, 0.15); color: #fff; font-size: 18px; font-weight: 900; width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; border-radius: 50%; cursor: pointer; z-index: 10; border: 1px solid rgba(0, 184, 212, 0.5); backdrop-filter: blur(4px); transition: 0.3s; }
+.main-prev { left: 10px; } .main-next { right: 10px; }
+.main-prev:hover, .main-next:hover { background: var(--brand-new); color: #000; box-shadow: 0 0 15px rgba(0, 184, 212, 0.6); transform: translateY(-50%) scale(1.1); }
+
+/* ✅ TAB BUTTONS FORCED SINGLE LINE (NO SCROLLBAR, NO WRAP) */
+.tab-header { display: flex; flex-wrap: nowrap !important; gap: 4px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px; overflow: hidden; }
+.tab-btn { flex: 1; text-align: center; white-space: nowrap; padding: 8px 4px; transition: 0.3s; font-weight: 700; }
+
+/* मोबाइल और टैबलेट के लिए फॉन्ट एडजस्टमेंट */
+@media (max-width: 768px) {
+  .tab-btn { font-size: 10.5px !important; padding: 8px 2px !important; letter-spacing: -0.2px; }
+}
+
+/* बहुत छोटी मोबाइल स्क्रीन के लिए (बटन एक लाइन में रहेंगे, बस टेक्स्ट एडजस्ट होगा) */
+@media (max-width: 480px) {
+  .tab-btn { font-size: 8.5px !important; white-space: normal !important; line-height: 1.2; padding: 6px 2px !important; }
+}
+
+#modalZoomImg {
+  transition: transform 0.1s ease-out;
+  transform-origin: center center !important; /* इमेज को बीच में रखने के लिए */
+  object-fit: contain;
+  display: block;
+  margin: auto;
+}
+
+</style>
+</head>
+<body>
+<!-- बैकग्राउंड एनीमेशन -->
+<div class="particles" id="particles"></div>
+<div class="wrap">
+
+<!-- 👑 ब्रांड हेडर -->
+<div class="brand-hdr">
+  <div class="bl">
+    <div class="av" title="Kamal Kant Tiwari">KKT</div>
+    <div><div class="bn">Kamal Kant Tiwari</div><div class="bs">High-Performance IT Systems & Hardware</div></div>
+  </div>
+  <div class="br">
+    <div class="cr">📞 <a href="tel:+919920300531"><strong>+91 9920 300 531</strong></a></div>
+    <div class="qref"><div class="ql">Quote Ref</div><div class="qv">#KKT-LP-154</div></div>
+  </div>
+</div>
+
+<div class="amazon-layout">
+
+  <!-- 🖼️ LEFT COLUMN: IMAGE GALLERY -->
+  <div class="gallery-section">
+    
+    <!-- 1. मेन इमेज / वीडियो -->
+    <div class="main-img-box" id="mainImgBox">
+      <span class="main-prev" onclick="slideMainImage(-1)">&#10094;</span>
+      
+      <!-- ✅ HIDDEN VIDEO TAG: जब भी आपको वीडियो लगाना हो, JS में object के अंदर isVideo: true कर दें -->
+      <video id="mainDisplayVideo" controls autoplay muted loop style="display:none; max-width:98%; max-height:98%; border-radius:8px;">
+         <source id="vidSource" src="" type="video/mp4">
+         Your browser does not support HTML video.
+      </video>
+
+      <img id="mainDisplayImg" src="" alt="Laptop Image" onclick="openFullscreenModal()">
+      
+      <span class="main-next" onclick="slideMainImage(1)">&#10095;</span>
+      <div class="swipe-hint"></div>
+    </div>
+    
+    <!-- 2. छोटे थंबनेल्स -->
+    <div class="thumb-row" id="thumbRow">
+      <!-- JS will auto generate thumbnails here -->
+    </div>
+
+    <div style="text-align: center; margin-top: 15px; padding: 10px; font-size: 11px; color: rgba(255,255,255,0.7); border: 1px dashed rgba(255,255,255,0.2); border-radius: 8px; background: rgba(0,0,0,0.25); line-height: 1.4;">
+      <em>📸 <strong>Note:</strong> Product visuals are for design reference. The actual delivered machine is a <strong>Certified A++ Refurbished</strong> unit. It guarantees 100% premium performance and may exhibit very minor signs of standard corporate usage.</em>
+    </div>
+
+    <div class="it-profile desktop-only">
+      <div class="it-title">💼 IT Services by KKT</div>
+      <ul class="it-list">
+        <li><strong>Brand New & Refurbished:</strong> Laptops, Desktops, Monitor, Workstations & Printers & Many More...</li>
+        <li><strong>Custom Workstations:</strong> Heavy-duty builds for CA Offices, 3D Designing, DTP, Gaming PC, Also For Other Requirements.</li>
+        <li><strong>Enterprise Networking:</strong> LAN Setup & Architecture, Router Configurations.</li>
+        <li><strong>Server Management:</strong> OS Installations, Tally.Prime & Software Setups.</li>
+        <li><strong>Corporate IT Support:</strong> Complete IT Hardware Setup & AMC Services.</li>
+        <li><strong>Hardware Repairing:</strong> All Types Of Repairing of Desktop & Laptops Motherboard, Screen Replacement.</li>
+      </ul>
+    </div> 
+   </div>  
+
+  <!-- 📝 RIGHT COLUMN: DETAILS -->
+  <div class="details-section">
+    
+    <!-- ✅ NEW PROD HEADER (REFURBISHED TRANSPARENCY) -->
+      <div class="prod-header">
+        <div class="badge" style="background: rgba(247, 201, 72, 0.15); color: var(--gold); border-color: rgba(247, 201, 72, 0.3);">
+          ♻️Certified REFURBISHED
+        </div>
+        <h1 id="dynTitle">DELL Latitude 5420 (A++ Refurbished)</h1>
+        <p id="dynSubtitle">Intel Core i5 11th Gen • 16GB RAM • 512GB SSD</p>
+      </div>
+
+    <!-- ✅ AMAZON STYLE PRICING UI (Psychology Update) -->
+    <div class="amz-price-box">
+      <div class="mrp-row">Est. Original Launch Value: <span class="mrp-strike" id="dynMrp">~ ₹ 1,05,000.00</span></div>
+      <div class="kkt-price-row">
+        <span class="discount-badge" id="dynDiscount">-56%</span>
+        <span class="kkt-price" id="dynPrice">₹ 45,500.00</span>
+      </div>
+      <div class="save-row" style="color:var(--brand-new);">Depreciation Benefit (You Save): <span id="dynSave">₹ 59,500.00</span></div>
+
+      <div id="gstBox" style="margin-top:12px; padding:12px; background:rgba(0,230,118,0.08); border:1px dashed #00e676; border-radius:8px; display:flex; justify-content:space-between; align-items:center;">
+   <div>
+      <div style="font-size:12px; color:var(--muted);">Base Laptop Value: <span id="dynBase" style="color:#fff; font-weight:bold;">₹ 00.00</span></div>
+      <div style="font-size:12px; color:var(--muted); margin-top:4px;">GST Paid (18%): <span id="dynGst" style="color:#fff; font-weight:bold;">₹ 00.00</span></div>
+   </div>
+   <div style="font-size:13px; color:#00e676; font-weight:900; text-align:right; line-height:1.2;">✔ 100% ITC<br>Claimable</div>
+</div>
+      
+      <!-- 💡 SMART BUY ADVANTAGE BOX -->
+      <div style="margin-top:12px; padding:12px 15px; border: 1px dashed var(--gold); background: rgba(247, 201, 72, 0.08); border-radius: 8px;">
+        <div style="color: var(--gold); font-size: 13px; font-weight: 800; margin-bottom:4px;">💡 The KKT Smart Buy Advantage:</div>
+        <div style="color:rgba(255,255,255,0.8); font-size: 11px; line-height: 1.5;">
+          Instead of buying cheap plastic (Celeron/i3) new laptops that slow down in a year, get this Enterprise-Grade machine built for heavy multitasking. Backed by KKT's 100% Risk-Free support. Final Inclusive Quotation Price.
+        </div>
+      </div>
+    </div>
+
+    <!-- ✅ VARIANT SELECTOR (3 Laptops) -->
+    <div class="variant-selector">
+      <div class="v-title">Select Model: <span style="color:var(--gold);" id="selectedSizeText">Dell 5420 (i5 11th Gen)</span></div>
+      <div class="v-options">
+      <button class="v-btn active" id="btn-dell5420" onclick="selectVariant('dell5420')">
+        Dell Lat 5420
+        <span>11th Gen | 16GB | 512GB</span>
+      </button>
+      <button class="v-btn" id="btn-hp3006tx" onclick="selectVariant('hp3006tx')">
+        HP Pavilion 14
+        <span>10th Gen | Nvidia MX250</span>
+      </button>
+      <button class="v-btn" id="btn-dell5400" onclick="selectVariant('dell5400')">
+        Dell Lat 5400
+        <span>8th Gen | 16GB | 512GB</span>
+      </button>
+    </div>
+    </div>
+
+    <div class="variant-selector" style="margin-top: 20px;">
+      <div class="v-title">Select RAM: <span style="color:var(--gold);" id="selectedRamText">16 GB (Recommended)</span></div>
+      <div class="v-options">
+        <button class="v-btn active" id="btn-ram16" onclick="changeRam(16)">
+          16 GB RAM
+          <span>Standard Config</span>
+        </button>
+        <button class="v-btn" id="btn-ram8" onclick="changeRam(8)">
+          8 GB RAM
+          <span style="color:var(--green);">Save ₹ 2,000</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- ✅ CUSTOM SERVICE BADGES (Refurbished Strategy) -->
+    <div class="service-row">
+      <div class="srv-item">
+        <div class="srv-icon">🛡️</div>
+        <div class="srv-text" id="dynWarrantyBadge">3-Year Part<br>Replacement Wty</div>
+      </div>
+      <div class="srv-item">
+        <div class="srv-icon">📦</div>
+        <div class="srv-text">Certified<br>A++ Grade Condition</div>
+      </div>
+      <div class="srv-item">
+        <div class="srv-icon">👨‍💻</div>
+        <div class="srv-text">1-Year KKT Premium<br>Service & Support SLA</div>
+      </div>
+    </div>
+
+    <!-- ✅ NEW TABS CONTAINER (4 Tabs - Ultra Pro Detailed) -->
+<div class="specs-container">
+  <div class="tab-header" style="display: flex; flex-wrap: nowrap; justify-content: space-between; gap: 4px; padding-bottom: 8px; overflow: hidden;">
+    <button class="tab-btn active" onclick="switchTab('tab-features', this)">🌟 Top Features</button>
+    <button class="tab-btn" onclick="switchTab('tab-specs', this)">⚙️ Full Specifications</button>
+    <button class="tab-btn" onclick="switchTab('tab-ports', this)">🔌 Ports & Connectivity</button>
+    <button class="tab-btn" onclick="switchTab('tab-box', this)">📦 What's In The Box</button>
+  </div>
+
+  <!-- 🌟 FEATURES TAB CONTENT -->
+  <div id="tab-features" class="tab-content active">
+    <div style="background: rgba(0, 184, 212, 0.1); border-left: 3px solid var(--brand-new); padding: 12px 15px; margin-bottom: 20px; border-radius: 4px;">
+      <strong style="color: var(--brand-new); font-size:12px; text-transform:uppercase;">🎯 Best Suitable For:</strong>
+      <div style="font-size:13.5px; color:#fff; margin-top:5px; font-weight:600;" id="dynBestFor"></div>
+    </div>
+    <ul class="feature-list" id="dynFeatures">
+      <!-- JS dynamically populates this list -->
+    </ul>
+  </div>
+
+  <!-- ⚙️ SPECIFICATIONS TAB CONTENT -->
+  <div id="tab-specs" class="tab-content">
+    <div id="dynSpecsHtml"></div>
+  </div>
+
+  <!-- 🔌 PORTS & CONNECTIVITY TAB CONTENT -->
+  <div id="tab-ports" class="tab-content">
+    <div id="dynPortsHtml"></div>
+  </div>
+
+  <!-- 📦 WHAT'S IN THE BOX TAB CONTENT -->
+  <div id="tab-box" class="tab-content">
+    <div style="padding: 20px; text-align: center; border: 1px dashed rgba(255,255,255,0.2); border-radius: 12px; background: rgba(0,0,0,0.2); margin-top: 10px;">
+        <div style="font-size: 40px; margin-bottom: 15px;">📦 + 🔌</div>
+        <h3 style="color: var(--gold); font-size: 20px; margin-bottom: 10px; border: none;">Included Items in this Package</h3>
+        <p style="font-size: 16px; color: #fff; font-weight: 700; margin-bottom: 10px;">1x Laptop System (Fully Configured)</p>
+        <p style="font-size: 16px; color: #fff; font-weight: 700; margin-bottom: 20px;">1x Compatible Power Adapter (Charger) & Cable</p>
+        <p style="font-size: 12.5px; color: var(--muted);">* Note: Laptop Bag, Mouse, or any external accessories are NOT included in this certified refurbished package.</p>
+    </div>
+  </div>
+
+  <!-- ✅ MOBILE CARD (फुटर के ठीक ऊपर दिखेगा) -->
+    <div class="it-profile mobile-only" style="width: 100%; margin-top: 30px;">
+      <div class="it-title">💼 IT Services by KKT</div>
+      <ul class="it-list">
+        <li><strong>Brand New & Refurbished:</strong> Laptops, Desktops, Monitor, Workstations & Printers.</li>
+        <li><strong>Custom Workstations:</strong> Heavy-duty builds for CA Offices, 3D Designing, DTP, Gaming.</li>
+        <li><strong>Enterprise Networking:</strong> LAN Setup & Architecture.</li>
+        <li><strong>Server Management:</strong> OS Installations, ERP & Software Setup.</li>
+        <li><strong>Corporate IT Support:</strong> Complete IT Hardware Setup & AMC Services.</li>
+        <li><strong>Hardware Repairing:</strong> All Types Of Repairing of Desktop & Laptops Motherboard, Screen Replacement.</li>
+      </ul>
+    </div>
+
+</div> <!-- End Amazon Layout -->
+
+</div> </div> <div class="kkt-footer">
+    <div class="kf-badge">QUOTATION</div>
+    <div class="kf-name">Kamal Kant Tiwari</div>
+    <div class="kf-sub">High-Performance IT Systems & Hardware Setup</div>
+    <div class="kf-contact">
+      <div><span style="color:#f50057; margin-right:5px;">📞</span> <a href="tel:+919920300531">+91 9920 300 531</a></div>
+      <div><span style="color:#fff; margin-right:5px;">✉️</span> <a href="mailto:supportkamal@gmail.com">supportkamal@gmail.com</a></div>
+      <div><span style="color:#ff1744; margin-right:5px;">📍</span> Malad West, Mumbai – 400064 IN Maharashtra, India</div>
+    </div>
+    <div class="kf-meta">
+      Quotation Ref: #KKT-LP-154 | Prices mentioned are final net prices.<br>
+      © 2026 Kamal Kant Tiwari — All rights reserved.
+    </div>
+</div>
+
+</div>
+
+<!-- 🖼️ FULL SCREEN ZOOM MODAL -->
+<div id="fullScreenModal" class="modal-overlay">
+  <span class="modal-close" onclick="closeFullscreenModal()">&times;</span>
+  <img class="modal-content" id="modalZoomImg">
+  <div class="modal-controls">
+    <span class="modal-prev" onclick="modalSlide(-1)">&#10094;</span>
+    <span class="modal-next" onclick="modalSlide(1)">&#10095;</span>
+  </div>
+</div>
+
+<script>
+// ✅ 1. बैकग्राउंड एनीमेशन
+const pc=document.getElementById('particles');
+for(let i=0;i<18;i++){const p=document.createElement('div');p.className='particle';p.style.cssText=`left:${Math.random()*100}%;width:${2+Math.random()*4}px;height:${2+Math.random()*4}px;animation-duration:${9+Math.random()*12}s;animation-delay:${Math.random()*12}s;opacity:${.12+Math.random()*.25}`;if(pc)pc.appendChild(p);}
+
+// ✅ 2. स्मार्ट इमेज और वीडियो गैलरी लॉजिक
+let currentIndex = 0;
+let currentVariantImages = []; // करंट इमेजेस/वीडियो सेव करने के लिए
+let currentModel = 'dell5420'; // डिफ़ॉल्ट लैपटॉप मॉडल
+let currentRam = 16; // डिफ़ॉल्ट RAM
+
+function changeImage(index) {
+  currentIndex = index;
+  const mainDisplayImg = document.getElementById("mainDisplayImg");
+  const mainDisplayVideo = document.getElementById("mainDisplayVideo");
+  const vidSource = document.getElementById("vidSource");
+  const thumbBoxes = document.querySelectorAll(".thumb-box");
+  
+  if(thumbBoxes.length === 0 || !currentVariantImages[index]) return;
+
+  const selectedMedia = currentVariantImages[index];
+
+  // Video vs Image Logic
+  if(selectedMedia.isVideo) {
+      mainDisplayImg.style.display = "none";
+      mainDisplayVideo.style.display = "block";
+      vidSource.src = selectedMedia.url;
+      mainDisplayVideo.load();
+  } else {
+      mainDisplayVideo.style.display = "none";
+      mainDisplayVideo.pause();
+      mainDisplayImg.style.display = "block";
+      mainDisplayImg.src = selectedMedia.url;
+  }
+  
+  thumbBoxes.forEach(box => box.classList.remove("active"));
+  if(thumbBoxes[currentIndex]) {
+    thumbBoxes[currentIndex].classList.add("active");
+    //thumbBoxes[currentIndex].scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+  }
+}
+
+// ✅ 3. ज़ूम मोडल लॉजिक (सिर्फ इमेजेस के लिए)
+const modal = document.getElementById("fullScreenModal");
+const modalZoomImg = document.getElementById("modalZoomImg");
+
+function openFullscreenModal() {
+  const currentMedia = currentVariantImages[currentIndex];
+  if(currentMedia && currentMedia.isVideo) return; 
+
+  if(modal && modalZoomImg) {
+    modal.style.display = "block";
+    modalZoomImg.src = document.getElementById("mainDisplayImg").src; 
+    
+    // 🚨 FIX: Translate को वापस जोड़ दिया गया है ताकि इमेज हमेशा सेंटर में रहे
+    zoomLevel = 1; 
+    modalZoomImg.style.transform = 'translate(-50%, -50%) scale(1)'; 
+  }
+}
+
+function closeFullscreenModal() { 
+  if(modal) modal.style.display = "none"; 
+  zoomLevel = 1;
+  if(modalZoomImg) modalZoomImg.style.transform = 'translate(-50%, -50%) scale(1)';
+}
+
+// 💡 माउस व्हील (स्क्रॉल) से ज़ूम करने का लॉजिक
+if(modalZoomImg) {
+  modalZoomImg.addEventListener('wheel', (e) => {
+      e.preventDefault();
+      zoomLevel += e.deltaY * -0.002;
+      zoomLevel = Math.min(Math.max(1, zoomLevel), 4);
+      // 🚨 FIX: ज़ूम करते समय भी Translate एक्टिव रहेगा
+      modalZoomImg.style.transform = `translate(-50%, -50%) scale(${zoomLevel})`;
+  });
+}
+
+function modalSlide(step) {
+  let tempIndex = currentIndex;
+  let loopCount = 0;
+  
+  do {
+      tempIndex = (tempIndex + step + currentVariantImages.length) % currentVariantImages.length;
+      loopCount++;
+      if(loopCount > currentVariantImages.length) return; 
+  } while (currentVariantImages[tempIndex].isVideo);
+  
+  currentIndex = tempIndex;
+  changeImage(currentIndex);
+  
+  if(modalZoomImg) {
+     modalZoomImg.src = currentVariantImages[currentIndex].url;
+     zoomLevel = 1;
+     modalZoomImg.style.transform = 'translate(-50%, -50%) scale(1)';
+  }
+}
+
+window.onclick = function(event) { if (event.target == modal) closeFullscreenModal(); }
+
+
+// ✅ इंडियन करेंसी फॉर्मेट फंक्शन
+function formatINR(amount) {
+  return "₹ " + amount.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+
+// ✅ 4. FULL VARIANT SWITCHER LOGIC (REFURBISHED LAPTOPS DATA)
+const variants = {
+  "dell5420": {
+    title: 'DELL Latitude 5420 (A++ Refurbished)',
+    mrp: 105000, price: 45500,
+    btnSubtitle: '11th Gen | 16GB | 512GB',
+    subtitle: 'Intel Core i5 11th Gen • 16GB RAM • 512GB SSD • Intel Iris Xe',
+    bestFor: 'Office Multitasking, Software Development, ERP/Tally, and Daily Corporate Use.',
+    features: [
+      '<strong>KKT Certified Condition:</strong> A++ Grade Refurbished. Thoroughly tested for thermals, battery health, and stable performance.',
+      '<strong>Reliable Processing:</strong> Intel Core i5 11th Gen CPU provides smooth and lag-free experience for regular office applications.',
+      '<strong>High-Speed Ports:</strong> Includes Thunderbolt™ 4 for fast data transfer and external monitor setups.',
+      '<strong>Ample Memory & Storage:</strong> 16GB RAM and 512GB NVMe SSD ensure quick boot times and zero hang issues with Chrome or Excel.',
+      '<strong>Corporate Build Quality:</strong> Dell Latitude series uses durable materials that last much longer than cheap plastic consumer laptops.',
+      '<strong>Tested Wireless:</strong> Wi-Fi and Bluetooth modules are fully stress-tested for uninterrupted connectivity.',
+      '<strong>Value for Money:</strong> Get a premium corporate-grade machine at the price of a basic entry-level new laptop.'
+    ],
+    specsHtml: `
+      <div class="spec-group-title">Processor & Core Architecture</div>
+      <div class="spec-row"><div class="spec-key">Processor Model</div><div class="spec-val hl">Intel® Core™ i5-1145G7 (11th Gen)</div></div>
+      <div class="spec-row"><div class="spec-key">Cores & Threads</div><div class="spec-val">4 Cores / 8 Threads | 8MB Cache</div></div>
+      <div class="spec-group-title">Memory & Storage Setup</div>
+      <div class="spec-row"><div class="spec-key">Primary RAM</div><div class="spec-val hl">16 GB DDR4 (Fully Tested)</div></div>
+      <div class="spec-row"><div class="spec-key">Storage Drive</div><div class="spec-val">512 GB M.2 PCIe NVMe SSD (Health Checked)</div></div>
+      <div class="spec-group-title">Display & Multimedia</div>
+      <div class="spec-row"><div class="spec-key">Screen Size & Type</div><div class="spec-val">14.0-inch FHD (1920 x 1080) Anti-Glare</div></div>
+      <div class="spec-row"><div class="spec-key">Graphics</div><div class="spec-val">Intel® Iris® Xe Graphics</div></div>
+      <div class="spec-row"><div class="spec-key">Webcam & Keyboard</div><div class="spec-val">HD Camera (Tested) | Standard Backlit Keyboard</div></div>
+    `,
+    portsHtml: `
+      <div class="spec-group-title">Wired & Wireless Interfaces</div>
+      <div class="spec-row"><div class="spec-key">Thunderbolt™ Ports</div><div class="spec-val hl">2x Type-C® Thunderbolt™ 4</div></div>
+      <div class="spec-row"><div class="spec-key">Standard USB</div><div class="spec-val">2x USB 3.2 Gen 1 Type-A</div></div>
+      <div class="spec-row"><div class="spec-key">Display Output</div><div class="spec-val">1x HDMI 2.0</div></div>
+      <div class="spec-row"><div class="spec-key">Network</div><div class="spec-val">1x RJ-45 Ethernet | MicroSD Card Reader</div></div>
+    `,
+    media: [
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782729459/1_uo2odr.jpg" },
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782729459/2_oopb14.jpg" },
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782729553/4_tewucu.jpg" },
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782729459/3_ryk5di.jpg" },
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782729459/5_dvwytl.jpg" },
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782729459/6_mso8oe.jpg" },
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782729460/7_wpw92h.jpg" },
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782729460/8_fzpi2s.jpg" }
+    ]
+  },
+  "hp3006tx": {
+    title: 'HP Pavilion 14-ce3006tx (A++ Refurbished)',
+    mrp: 84990, price: 48500,
+    btnSubtitle: '10th Gen | Nvidia MX250',
+    subtitle: 'Intel Core i5 10th Gen • 2GB Nvidia GPU • 16GB RAM • 512GB SSD',
+    bestFor: 'Budget Graphic Designing (Photoshop/Corel), Content Creation, and Executive use.',
+    features: [
+      '<strong>KKT Certified Condition:</strong> 100% Quality checked refurbished unit. Great for designers on a strict budget.',
+      '<strong>Dedicated Graphics:</strong> 2GB Nvidia MX250 provides that extra push needed for rendering and graphic design tasks.',
+      '<strong>Professional Look:</strong> Sleek metallic finish that holds up well and looks premium even as a refurbished machine.',
+      '<strong>Clear IPS Display:</strong> 14-inch FHD panel offers bright and sharp visuals, fully tested for dead pixels.',
+      '<strong>Smooth Multitasking:</strong> 16GB RAM ensures your design software and browser tabs run concurrently without freezing.',
+      '<strong>Quality Checked:</strong> Keyboard, trackpad, display hinges, and ports have passed strict KKT operational tests.'
+    ],
+    specsHtml: `
+      <div class="spec-group-title">Processor & Core Architecture</div>
+      <div class="spec-row"><div class="spec-key">Processor Model</div><div class="spec-val hl">Intel® Core™ i5-1035G1 (10th Gen)</div></div>
+      <div class="spec-row"><div class="spec-key">Cores & Threads</div><div class="spec-val">4 Cores / 8 Threads</div></div>
+      <div class="spec-group-title">Memory, Storage & Graphics</div>
+      <div class="spec-row"><div class="spec-key">Primary RAM</div><div class="spec-val hl">16 GB DDR4 (Tested)</div></div>
+      <div class="spec-row"><div class="spec-key">Storage Drive</div><div class="spec-val">512 GB PCIe® NVMe™ SSD (Health Checked)</div></div>
+      <div class="spec-row"><div class="spec-key">Dedicated GPU</div><div class="spec-val hl">NVIDIA® GeForce® MX250 (2 GB GDDR5)</div></div>
+      <div class="spec-group-title">Display & Multimedia</div>
+      <div class="spec-row"><div class="spec-key">Screen Size & Type</div><div class="spec-val">14.0" FHD (1920 x 1080) IPS, Anti-Glare</div></div>
+      <div class="spec-row"><div class="spec-key">Audio & Keyboard</div><div class="spec-val">Audio by B&O (Tested) | Island-style Keyboard</div></div>
+    `,
+
+    portsHtml: `
+      <div class="spec-group-title">Wired & Wireless Interfaces</div>
+      <div class="spec-row"><div class="spec-key">USB Type-C™</div><div class="spec-val hl">1x USB 3.1 Type-C™ (Data Transfer Only)</div></div>
+      <div class="spec-row"><div class="spec-key">Standard USB</div><div class="spec-val">2x USB 3.1 Type-A</div></div>
+      <div class="spec-row"><div class="spec-key">Display Output</div><div class="spec-val">1x HDMI 1.4b</div></div>
+      <div class="spec-row"><div class="spec-key">Network & Audio</div><div class="spec-val">1x RJ-45 LAN | Headphone/Mic combo jack</div></div>
+    `,
+    media: [
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782731384/1_pxmlwf.jpg" },
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782731385/2_eeyefx.jpg" },
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782731384/3_hhzypy.jpg" },
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782731385/4_h0cyqp.jpg" },
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782731387/6_wq23wr.jpg" },
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782731386/5_v44c30.jpg" }
+    ]
+  },
+  "dell5400": {
+    title: 'DELL Latitude 5400 (A++ Refurbished)',
+    mrp: 90000, price: 39500,
+    btnSubtitle: '8th Gen | 16GB | 512GB',
+    subtitle: 'Intel Core i5 8th Gen (Quad-Core) • 16GB RAM • 512GB SSD',
+    bestFor: 'BPO/Telecalling Setups, Standard Office Admin, Tally Single User, and Budget Office Work.',
+    features: [
+      '<strong>KKT Certified Condition:</strong> Excellent budget choice for heavy daily office use. Fully tested and certified.',
+      '<strong>Sturdy Corporate Design:</strong> Built with high-density polymer. A solid machine that withstands regular office wear and tear.',
+      '<strong>Consistent Performance:</strong> 8th Gen Quad-Core i5 with 16GB RAM handles data entry, Tally, and Chrome smoothly.',
+      '<strong>Practical Connectivity:</strong> Plenty of USB ports, HDMI, and a LAN port so you don’t need to buy extra adapters.',
+      '<strong>Fast Storage:</strong> 512GB SSD ensures quick boot times compared to older HDD models.',
+      '<strong>Strict Quality Check:</strong> Keyboard keys, trackpad, ports, and overall system health are fully stress-tested before dispatch.'
+    ],
+    specsHtml: `
+      <div class="spec-group-title">Processor & Core Architecture</div>
+      <div class="spec-row"><div class="spec-key">Processor Model</div><div class="spec-val hl">Intel® Core™ i5 (8th Gen Quad-Core)</div></div>
+      <div class="spec-row"><div class="spec-key">Cores & Threads</div><div class="spec-val">4 Cores / 8 Threads</div></div>
+      <div class="spec-group-title">Memory & Storage Setup</div>
+      <div class="spec-row"><div class="spec-key">Primary RAM</div><div class="spec-val hl">16 GB DDR4 (Tested)</div></div>
+      <div class="spec-row"><div class="spec-key">Storage Drive</div><div class="spec-val">512 GB M.2 PCIe NVMe SSD (Health Checked)</div></div>
+      <div class="spec-group-title">Display & Build Quality</div>
+      <div class="spec-row"><div class="spec-key">Screen Size & Type</div><div class="spec-val">14.0-inch FHD (1920 x 1080) Anti-Glare</div></div>
+      <div class="spec-row"><div class="spec-key">Graphics System</div><div class="spec-val">Integrated Intel® UHD Graphics 620</div></div>
+      <div class="spec-row"><div class="spec-key">Chassis Material</div><div class="spec-val">Durable Polymer Corporate Build</div></div>
+    `,
+    portsHtml: `
+      <div class="spec-group-title">Wired & Wireless Interfaces</div>
+      <div class="spec-row"><div class="spec-key">USB Type-C™</div><div class="spec-val hl">1x USB Type-C™ (Supports DisplayPort)</div></div>
+      <div class="spec-row"><div class="spec-key">Standard USB</div><div class="spec-val">3x USB 3.1 Type-A</div></div>
+      <div class="spec-row"><div class="spec-key">Display Output</div><div class="spec-val">1x HDMI 1.4b</div></div>
+      <div class="spec-row"><div class="spec-key">Network</div><div class="spec-val">1x RJ-45 Ethernet | SD Card Reader</div></div>
+    `,
+    media: [
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782730650/1_hv2spv.jpg" },
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782730648/2_ojzops.jpg" },
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782730649/3_h3segk.jpg" },
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782730649/4_k9acco.jpg" },
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782730647/5_cpnxbh.jpg" },
+      { type: 'image', isVideo: false, url: "https://res.cloudinary.com/dje4iytsn/image/upload/v1782730648/6_lskeyn.jpg" }
+    ]
+  }
+};
+
+
+// ✅ नया फंक्शन: RAM बदलने पर कॉल होगा
+function changeRam(ramSize) {
+  currentRam = ramSize;
+  
+  // बटन UI अपडेट
+  document.getElementById("btn-ram16").classList.remove("active");
+  document.getElementById("btn-ram8").classList.remove("active");
+  document.getElementById("btn-ram" + ramSize).classList.add("active");
+  
+  // टाइटल अपडेट
+  document.getElementById("selectedRamText").innerText = ramSize === 16 ? "16 GB (Recommended)" : "8 GB (-₹ 2,000)";
+  
+  // प्राइस और GST को दोबारा कैलकुलेट करने के लिए मेन फंक्शन कॉल
+  selectVariant(currentModel);
+}
+
+// ✅ मेन फंक्शन (जिसमें GST हर बार 100% अपडेट होगा)
+function selectVariant(modelKey) {
+  currentModel = modelKey; 
+  
+  // 1. Buttons UI Update
+  document.getElementById("btn-dell5420").classList.remove("active");
+  document.getElementById("btn-hp3006tx").classList.remove("active");
+  document.getElementById("btn-dell5400").classList.remove("active");
+  document.getElementById("btn-" + modelKey).classList.add("active");
+
+  const data = variants[modelKey];
+  
+  // ✅ 2. RAM के हिसाब से प्राइस एडजस्टमेंट
+  let finalPrice = data.price;
+  let btnSubText = data.btnSubtitle;
+  let mainSubText = data.subtitle;
+
+  if (currentRam === 8) {
+      finalPrice = finalPrice - 2000; // 8GB सेलेक्ट करने पर ₹2000 माइनस
+      btnSubText = btnSubText.replace("16GB", "8GB");
+      mainSubText = mainSubText.replace("16GB RAM", "8GB RAM");
+  }
+
+  // 3. Pricing & Savings calculation
+  const saveAmount = data.mrp - finalPrice;
+  const discountPercent = Math.round((saveAmount / data.mrp) * 100);
+
+  // ✅ 4. REVERSE GST MATH (18%) - यहाँ फिक्स किया गया है
+  const baseVal = finalPrice / 1.18;
+  const gstVal = finalPrice - baseVal;
+  
+  const dynBaseEl = document.getElementById("dynBase");
+  const dynGstEl = document.getElementById("dynGst");
+  
+  // GST को स्क्रीन पर तुरंत अपडेट करें
+  if (dynBaseEl) dynBaseEl.innerText = formatINR(baseVal);
+  if (dynGstEl) dynGstEl.innerText = formatINR(gstVal);
+
+  // 5. Update Main Text Details
+  document.getElementById("dynTitle").innerText = data.title;
+  document.getElementById("dynSubtitle").innerText = mainSubText;
+  document.getElementById("dynMrp").innerText = formatINR(data.mrp);       
+  document.getElementById("dynPrice").innerText = formatINR(finalPrice);   
+  document.getElementById("dynDiscount").innerText = "-" + discountPercent + "%"; 
+  document.getElementById("dynSave").innerText = formatINR(saveAmount);    
+  document.getElementById("selectedSizeText").innerText = btnSubText;
+
+  // 6. Update Features & Best For
+  document.getElementById("dynBestFor").innerText = data.bestFor;
+  const featureHtml = data.features.map(f => {
+      let text = f;
+      if(currentRam === 8) text = text.replace("16GB", "8GB").replace("16 GB", "8 GB");
+      return `<li>${text}</li>`;
+  }).join('');
+  document.getElementById("dynFeatures").innerHTML = featureHtml;
+
+  // 7. Update Full Specs & Ports
+  let specsHtml = data.specsHtml;
+  
+  // वारंटी लॉजिक
+  let warrantyText = (modelKey === 'hp3006tx') ? "1-Year Company Part Warranty" : "3-Year Company Part Warranty";
+  let badgeText = (modelKey === 'hp3006tx') ? "1-Year Part<br>Replacement Wty" : "3-Year Part<br>Replacement Wty";
+  
+  const warrantyBadge = document.getElementById("dynWarrantyBadge");
+  if(warrantyBadge) warrantyBadge.innerHTML = badgeText;
+  
+  specsHtml += `
+    <div class="spec-group-title">Warranty & Service</div>
+    <div class="spec-row"><div class="spec-key">Part Warranty</div><div class="spec-val hl">${warrantyText}</div></div>
+    <div class="spec-row"><div class="spec-key">Service Support</div><div class="spec-val">1-Year KKT Premium Service SLA</div></div>
+  `;
+
+  if (currentRam === 8) {
+      specsHtml = specsHtml.replace(/16 GB/g, "8 GB");
+  }
+  document.getElementById("dynSpecsHtml").innerHTML = specsHtml;
+  document.getElementById("dynPortsHtml").innerHTML = data.portsHtml;
+
+  // 8. Media Logic
+  currentVariantImages = data.media; 
+  const thumbRow = document.getElementById("thumbRow");
+  if(thumbRow) {
+      thumbRow.innerHTML = ""; 
+      currentVariantImages.forEach((mediaObj, index) => {
+        let playIcon = mediaObj.isVideo ? `<div class="video-icon-overlay" style="display:block;">▶️</div>` : '';
+        const thumbHTML = `<div class="thumb-box" onclick="changeImage(${index})">
+                             <img src="${mediaObj.isVideo ? 'https://via.placeholder.com/70x70/000000/ffffff?text=VIDEO' : mediaObj.url}" alt="View ${index + 1}">
+                             ${playIcon}
+                           </div>`;
+        thumbRow.innerHTML += thumbHTML;
+      });
+  }
+  changeImage(0);
+}
+
+// ✅ 5. TAB SWITCHING LOGIC
+function switchTab(tabId, element) {
+  document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+  
+  document.getElementById(tabId).classList.add('active');
+  element.classList.add('active');
+}
+
+// ✅ 6. MAIN IMAGE/VIDEO SLIDER LOGIC
+function slideMainImage(step) {
+  const thumbBoxes = document.querySelectorAll(".thumb-box");
+  let newIndex = (currentIndex + step + thumbBoxes.length) % thumbBoxes.length;
+  changeImage(newIndex);
+}
+
+// ✅ 7. AUTO-LOAD DELL 5420 BY DEFAULT
+window.onload = function() { 
+  selectVariant('dell5420'); 
+};
+
+// ✅ 100% STABLE AUTO-SLIDE PATCH
+let autoSlideTimer;
+
+function startAutoSlide() {
+  clearInterval(autoSlideTimer);
+  autoSlideTimer = setInterval(() => {
+    const thumbs = document.querySelectorAll(".thumb-box");
+    if (thumbs.length <= 1) return;
+
+    let activeThumb = document.querySelector(".thumb-box.active");
+    if (!activeThumb) return;
+
+    let nextThumb = activeThumb.nextElementSibling;
+    if (!nextThumb || !nextThumb.classList.contains("thumb-box")) {
+      nextThumb = thumbs[0];
+    }
+    
+    // 💡 यहाँ से वो कोड हटा दिया है जो आपको ऊपर खींच रहा था (nextThumb.scrollIntoView)
+    // अब यह सिर्फ इमेज बदलता है, स्क्रॉलिंग को छेड़ता नहीं
+    nextThumb.click(); 
+  }, 3000); 
+}
+
+// 💡 HOVER पर स्लाइडर रुकने का फंक्शन
+function stopAutoSlide() { clearInterval(autoSlideTimer); }
+
+const mainBoxEl = document.querySelector(".main-img-box");
+if (mainBoxEl) {
+  mainBoxEl.addEventListener("mouseenter", stopAutoSlide);
+  mainBoxEl.addEventListener("mouseleave", startAutoSlide);
+}
+
+// 💡 स्लाइडर शुरू करें (बिना किसी ऑटो-स्क्रॉल के)
+startAutoSlide();
+
+</script>
+</body>
+</html>
